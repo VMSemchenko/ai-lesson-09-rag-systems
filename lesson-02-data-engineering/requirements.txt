@@ -1,0 +1,24 @@
+# Encoding detection
+charset-normalizer>=3.0.0
+
+# File type detection via magic bytes
+filetype>=1.2.0
+
+# HTML parsing
+beautifulsoup4>=4.12.0
+
+# Document parsing (PDF, DOCX, XLSX)
+unstructured[pdf,docx,xlsx]>=0.16.0
+
+# PDF table extraction
+pdfplumber>=0.10.0
+
+# Text chunking for RAG/embeddings
+langchain-text-splitters>=0.3.0
+
+# Notebook evaluation
+nbformat>=5.0.0
+
+# Sample file generation
+openpyxl>=3.1.0
+python-docx>=1.1.0
